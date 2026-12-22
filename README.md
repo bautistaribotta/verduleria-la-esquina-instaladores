@@ -36,7 +36,7 @@ Funciona sin internet y los datos quedan en la computadora. No emite facturas.
 
 Cuando hay una versión nueva, el programa la descarga y muestra un aviso con dos opciones: **Actualizar ahora** o **Más tarde**. Nunca se instala sin que alguien lo acepte, y los datos se conservan.
 
-También se puede ejecutar un instalador más nuevo encima: el resultado es el mismo.
+También se puede ejecutar un instalador más nuevo encima, con el programa cerrado. Los datos también se conservan.
 
 ## Cómo desinstalarlo
 
